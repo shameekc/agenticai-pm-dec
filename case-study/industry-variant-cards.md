@@ -1,5 +1,5 @@
 # Industry Variant Cards
-## Agent-driven Automation in Products · IPL · Cohort ICAIPM2026F (Oct 2026)
+## Agent-driven Automation in Products · IPL · Cohort ICAIPM-2026H (Dec 2026)
 
 *Optional playground. Every session runs on the core Wren CX case (Variant 6, D2C), and the capstone is a separate problem statement. These cards show the same agent in five other industries, if you want to try the exercises in a different domain.*
 

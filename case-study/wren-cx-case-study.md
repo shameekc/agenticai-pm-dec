@@ -1,5 +1,5 @@
 # Wren CX — Case Study
-## Agent-driven Automation in Products · IPL · Cohort ICAIPM2026F (Oct 2026)
+## Agent-driven Automation in Products · IPL · Cohort ICAIPM-2026H (Dec 2026)
 
 ---
 

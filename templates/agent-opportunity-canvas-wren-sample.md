@@ -1,5 +1,5 @@
 # Agent Opportunity Canvas — Worked Example: Wren CX Support Agent
-**Agent-driven Automation in Products · IPL · Cohort ICAIPM2026F**
+**Agent-driven Automation in Products · IPL · Cohort ICAIPM-2026H**
 
 *A filled canvas for the course case (`case-study/wren-cx-case-study.md`). Use it as a model for depth and tone, not as answers to copy. Your capstone canvas uses the blank template: `templates/agent-opportunity-canvas.md`.*
 

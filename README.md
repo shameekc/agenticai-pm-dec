@@ -1,5 +1,5 @@
 # Agent-driven Automation in Products
-**Institute of Product Leadership · Session 1 student material**
+**Institute of Product Leadership · Cohort ICAIPM-2026H · 6:00–9:00 PM IST · Session 1 student material**
 Prof. Shameek Chakravarty
 
 | Session | Theme | Materials |

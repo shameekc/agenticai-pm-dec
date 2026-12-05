@@ -1,5 +1,5 @@
 # Agent Opportunity Canvas
-**Agent-driven Automation in Products · IPL · Cohort ICAIPM2026F**
+**Agent-driven Automation in Products · IPL · Cohort ICAIPM-2026H**
 
 *A one-page brief for deciding whether an agent is worth building, and what it must do to be trusted. Fill it before anyone writes a prompt. A blank box means a decision hasn't been made yet.*
 

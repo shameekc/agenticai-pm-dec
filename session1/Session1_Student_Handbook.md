@@ -517,11 +517,11 @@ It has 16 boxes in four bands:
 
 > **Discuss:** in the chat, one line: *one thing an agent does that a workflow can't.*
 
-### Homework 1 — Capstone problem, team and canvas (due Wed 9 Dec, end of day)
+### Homework 1 — Capstone problem, team and canvas (due Fri 11 Dec, end of day)
 1. **Form your capstone team and freeze it.** Team size and the submission channel are as IPL specifies.
 2. **Pick your capstone problem statement:** one from the sample list you'll receive or, better, one from your own work. It must not be Wren.
 3. **Fill the full Agent Opportunity Canvas** (`templates/agent-opportunity-canvas.md`, all 16 boxes) for that problem, as a team. Use the Wren sample as your model for depth. Numbers, not adjectives; blank boxes are allowed only where you genuinely don't know yet, and then the box should say what you'd need to find out.
-4. **Submit** the team list, the problem statement and the canvas by **Wednesday 9 December, end of day.**
+4. **Submit** the team list, the problem statement and the canvas by **Friday 11 December, end of day.**
 
 ### Homework 2 — Agent Teardown (individual, due Fri 11 Dec, end of day; about 90 minutes)
 Pick one live AI assistant or agent you can use as a customer: a bank's WhatsApp bot, an airline, food-delivery or telecom support bot, or Copilot or Gemini inside a tool you use at work.

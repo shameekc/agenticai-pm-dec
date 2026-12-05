@@ -390,7 +390,7 @@ Write a customer-facing response that:
 
 **Where the pipeline breaks:** a pipeline that handles the happy path is a demo. A pipeline with a documented failure-modes section is a product. *What would you write in the PRD's failure modes if Step 2's routing were wrong?*
 
-> **In the Agentic AI Lab:** [Lab 12 · Trace Viewer](https://agentic-ai-lab-rho.vercel.app/labs/trace-viewer). See the pipeline you just built as engineering would: classify → route → tool call → draft → review, with tokens and latency per step. Run Ticket A, then Ticket D.
+> **In the Agentic AI Lab:** [Trace Viewer](https://agentic-ai-lab-rho.vercel.app/labs/trace-viewer) (it sits under Session 1 on the lab site, numbered 12). See the pipeline you just built as engineering would: classify → route → tool call → draft → review, with tokens and latency per step. Run Ticket A, then Ticket D.
 
 ---
 

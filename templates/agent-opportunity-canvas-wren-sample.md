@@ -114,7 +114,7 @@
 
 ### 10. Decision loop and architecture
 - **Perceive:** reads the ticket, checks for injection, looks up order and customer history
-- **Decide:** classifies (ORDER_ISSUE / PRODUCT_QUERY / RETURNS / COMPLAINT / BILLING / UNKNOWN) and routes by ordered rules: injection → REJECT · complaint → ESCALATE · unknown → GATHER_INFO · no ID → GATHER_INFO · confidence < 0.80 → HUMAN_REVIEW · else AUTO_RESOLVE
+- **Decide:** classifies (ORDER_ISSUE / PRODUCT_QUERY / RETURNS / COMPLAINT / BILLING / UNKNOWN) and routes by ordered rules: injection → REJECT · complaint → ESCALATE · unknown → GATHER_INFO · no ID → GATHER_INFO · claim > ₹10,000 → HUMAN_REVIEW · confidence < 0.80 → HUMAN_REVIEW · else AUTO_RESOLVE
 - **Act:** drafts a reply (≤ 75 words), runs the reviewer, sends or hands off, updates the ticket
 - **Learn:** logs every decision and its reasoning; where a human overrides the agent, that difference feeds the golden dataset
 

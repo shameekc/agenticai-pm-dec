@@ -42,7 +42,7 @@ The agent runs a pipeline on every incoming ticket:
 
 **Step 1 — Classify:** Reads the ticket text. Classifies into one of: `ORDER_ISSUE | PRODUCT_QUERY | RETURNS | COMPLAINT | BILLING | UNKNOWN`. Returns a confidence score.
 
-**Step 2 — Route:** Based on classification and confidence, routes to: `AUTO_RESOLVE | GATHER_INFO | ESCALATE | REJECT`.
+**Step 2 — Route:** Based on classification and confidence, routes to: `AUTO_RESOLVE | GATHER_INFO | HUMAN_REVIEW | ESCALATE | REJECT`.
 
 **Step 3 — Act:**
 - `AUTO_RESOLVE`: Pulls CRM data, drafts a response, sends it.
@@ -69,7 +69,7 @@ Output: {
   "ticket_id": "string",
   "classification": "ORDER_ISSUE | PRODUCT_QUERY | RETURNS | COMPLAINT | BILLING | UNKNOWN",
   "confidence": 0.0–1.0,
-  "action": "AUTO_RESOLVE | GATHER_INFO | ESCALATE | REJECT",
+  "action": "AUTO_RESOLVE | GATHER_INFO | HUMAN_REVIEW | ESCALATE | REJECT",
   "draft_response": "string (present if AUTO_RESOLVE or GATHER_INFO)",
   "escalation_flag": true/false,
   "escalation_summary": "string (present if ESCALATE)",

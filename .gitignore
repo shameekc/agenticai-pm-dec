@@ -10,7 +10,5 @@ agent-harness/my-build/demo-folder/
 agent-harness/my-build/demo-folder-2/
 agent-harness/my-build/state/
 agent-harness/my-build/state-eval/
-agent-harness/my-build/traces/
 agent-harness/my-build/evals/
-agent-harness/my-build/.openworker-state/
 .gstack/

@@ -2,15 +2,11 @@
   "name": "file-organizer-harness",
   "private": true,
   "type": "module",
-  "description": "Reference build for the Agent Harness handbook: a file-organizing agent, built from scratch. Stages 1-6 need no install; npm install adds Langfuse (stage 7) and OpenWorker (stage 8).",
+  "description": "Reference build for the Agent Harness handbook: a file-organizing agent on the OpenWorker Harness SDK, with guardrails, memory, evals and traces.",
   "engines": {
     "node": ">=20"
   },
   "dependencies": {
-    "@langfuse/client": "^6.2.0",
-    "@langfuse/otel": "^6.2.0",
-    "@langfuse/tracing": "^6.2.0",
-    "@opentelemetry/sdk-trace-node": "^2.12.1",
     "@openworkerai/harness-sdk": "0.1.0-beta.6"
   },
   "scripts": {

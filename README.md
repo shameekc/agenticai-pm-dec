@@ -24,7 +24,7 @@ New materials are added to this repo before each session. Pull (or re-download) 
 | `session1/` | The Session 1 handbook |
 | `session2/` | The Session 2 handbook and three short decks (`How_MCP_Works.html`, `Build_With_A_Coding_Agent_Deck.html`, `Evals_Deck.html`): download and open in a browser |
 | `session3/` | The Session 3 handbook, two teaching decks (`Measure_And_Ship_Deck.html`, `Capstone_Brief_Deck.html`) and the course review quiz (`Course_Review_Quiz.html`): download and open in a browser |
-| `agent-harness/` | **Build an agent harness from scratch**: a build-along handbook ([`Agent_Harness_Handbook.md`](agent-harness/Agent_Harness_Handbook.md)) that reviews the whole course by building a file-organizing agent in stages (tools → loop → guardrails → memory → evals → traces), plus a tested reference build in `reference/` |
+| `agent-harness/` | **Build an agent harness**: a build-along handbook ([`Agent_Harness_Handbook.md`](agent-harness/Agent_Harness_Handbook.md)) that reviews the whole course by building a file-organizing agent on the OpenWorker Harness SDK, in stages (tools → agent → guardrails → memory → evals → traces), plus a tested reference build in `reference/` |
 | `case-study/` | The Wren CX case + optional industry variant cards |
 | `sample_data/` | Support tickets (`wren_tickets.json`), the simulated CRM (`crm_orders.json`), the golden dataset (`golden_dataset.csv`) and inputs for the PM workflows (`pm_workflow_inputs/`) |
 | `mcp-server/` | The Wren mock MCP server (ticket inbox + CRM) for Session 2. Python 3 standard library, nothing to install |

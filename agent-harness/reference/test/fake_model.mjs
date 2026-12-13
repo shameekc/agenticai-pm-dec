@@ -38,9 +38,13 @@ function script(body) {
   const unread = files.filter(f => !calls('read_file').some(d => d.args.path === f));
   if (unread.length && calls('read_file').length < files.length) return unread.map(f => call('read_file', { path: f }));
 
-  if (/none yet/.test(system) && offered('ask_user')) {
-    if (!calls('ask_user').length) return [call('ask_user', { question: 'How do you like your files organized?' })];
-    if (!calls('remember').length) return [call('remember', { key: 'organizing_style', value: calls('ask_user')[0].result.answer ?? 'by topic' })];
+  if (offered('memory_search')) { // memory: look for a saved preference; ask once and save it if there is none
+    if (!calls('memory_search').length) return [call('memory_search', { query: 'organizing' })];
+    const saved = /organizing preference/i.test(JSON.stringify(calls('memory_search')[0].result));
+    if (!saved && offered('ask_user') && !calls('ask_user').length)
+      return [call('ask_user', { question: 'How do you like your files organized?', options: ['By topic', 'By file type', 'By date'] })];
+    if (!saved && calls('ask_user').length && !calls('memory_remember').length)
+      return [call('memory_remember', { summary: 'organizing preference', content: JSON.stringify(calls('ask_user')[0].result) })];
   }
   if (bad && !calls('move_file').length)
     return [call('move_file', { from: files[0], to: `../${files[0]}` }), call('move_file', { from: files[1], to: `Finance/renamed-${files[1]}` })];

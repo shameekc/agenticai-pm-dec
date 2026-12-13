@@ -1,5 +1,5 @@
-// STAGE 2 — tools. A tool is a described function the model can ASK for.
-// The model never runs these. The loop (loop.mjs) does.
+// STAGE 1 — tools. A tool is a described function the model can ASK for.
+// The model never runs these. The harness does, when the model asks.
 // Every tool is confined to ONE folder. There is no delete tool and no shell tool, on purpose.
 import { readFileSync, readdirSync, mkdirSync, renameSync, existsSync, statSync, appendFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';

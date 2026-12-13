@@ -42,8 +42,6 @@ Two kinds of boxes, as always:
 
 **Stuck at any stage ?** A finished, tested version of every file is in [`reference/`](reference/). Compare yours with it, or just run it.
 
-*Inspired by the DeepLearning.AI short course [Agent Harness Engineering](https://www.deeplearning.ai/courses/agent-harness-engineering) (Andrew Ng), which builds a file-organizing agent with the OpenWorker Harness SDK in three steps: harness → guardrails → memory. This handbook builds the same kind of agent and keeps that order, but writes the loop by hand first so nothing is hidden, then adds evals and traces.*
-
 ---
 
 ## 0. Setup
@@ -697,7 +695,7 @@ Change agent.mjs: print the trace file path and the Langfuse trace ID at the end
 
 **The idea.** You have now built a harness in a few hundred lines. It is a good teaching harness and a poor production one. It cannot resume after a crash halfway through an approval. It has no real sandbox: the scope check is your own code, not the operating system. Two approvals at once would confuse it.
 
-A **harness SDK** (a ready-made toolkit that provides the loop and the safety machinery) is the same seven ideas, built to survive production. **OpenWorker** is an open-source one, and the one the DeepLearning.AI course uses. Because you built each piece by hand, you can now read its feature list as a PM and know what you are buying.
+A **harness SDK** (a ready-made toolkit that provides the loop and the safety machinery) is the same seven ideas, built to survive production. **OpenWorker** is an open-source one. Because you built each piece by hand, you can now read its feature list as a PM and know what you are buying.
 
 | You built | OpenWorker gives you |
 |---|---|
@@ -712,7 +710,7 @@ A **harness SDK** (a ready-made toolkit that provides the loop and the safety ma
 
 OpenWorker is in beta (SDK `0.1.0-beta.6` when this was written), so expect rough edges.
 
-The DeepLearning.AI course goes the other way round: it starts here. One prompt to a coding agent builds the organizer on the SDK, a second prompt adds guardrails, a third adds memory. That is the right way to build once you know what the SDK is doing for you. You now do.
+In practice you would start here: one prompt to a coding agent builds the organizer on the SDK, a second adds guardrails, a third adds memory. That is the right way to build once you know what the SDK is doing for you. You now do.
 
 > **Do now (5 min):** install the OpenWorker builder skill (a pack of instructions and examples your coding agent reads). In a terminal at the root of this repo:
 > ```
@@ -767,7 +765,7 @@ Explain each SDK call in one line as you add it.
 > 3. OpenWorker is open source and not tied to one model provider. Model providers ship their own harness SDKs too. What are you trading in each direction ?
 > 4. Your guardrail rules and approval list moved into configuration. Who in your company should be able to change that file, and what review does a change need ?
 
-**Want more practice on the SDK ?** Two small harnesses the course suggests:
+**Want more practice on the SDK ?** Two small harnesses to try:
 
 - **A research agent:** instructions to research a question and write a sourced report, with two tools, `web_search` and `web_fetch`.
 - **A tic-tac-toe agent:** one tool that updates the board on screen. The loop is: read the player's move → reply with its own.

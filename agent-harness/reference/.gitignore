@@ -1,0 +1,9 @@
+node_modules/
+.env
+demo-folder/
+state/
+state-eval/
+traces/
+evals/
+.openworker-state/
+demo-folder-2/

@@ -1,3 +1,16 @@
 .DS_Store
 __pycache__/
 mcp-server/state/
+
+# Agent harness build-along: keys and generated files. The build folder itself stays visible,
+# because some coding agents cannot see files that git ignores.
+.env
+node_modules/
+agent-harness/my-build/demo-folder/
+agent-harness/my-build/demo-folder-2/
+agent-harness/my-build/state/
+agent-harness/my-build/state-eval/
+agent-harness/my-build/traces/
+agent-harness/my-build/evals/
+agent-harness/my-build/.openworker-state/
+.gstack/
